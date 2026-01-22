@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Mohanish!<br>💻 I enjoy building projects, learning new technologies, and contributing to open source.<br>🚀 Currently focusing on improving my skills and shipping useful tools.I'm Software Developer.
+👋 Hi, I'm Muskan!<br>💻 I enjoy building projects, learning new technologies, and contributing to open source.<br>🚀 Currently focusing on improving my skills and shipping useful tools.I'm Software Developer.
 
 
 ## 🌐 Socials:
